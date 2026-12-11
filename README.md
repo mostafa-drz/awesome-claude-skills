@@ -221,6 +221,7 @@ Skills are not MCP servers and not tools. MCP defines how an agent connects to e
 ### Assistive Technology
 
 - [ASD-AuDHD-PAI-Skills](https://github.com/emory/ASD-AuDHD-PAI-Skills) - New collection, first skill [pda-reframing](https://github.com/emory/ASD-AuDHD-PAI-Skills/blob/main/Skills/pda-reframing/SKILL.md) can reframe requests or decisions to defeat Persistent Demand Avoidance flavors of autism spectrum disorders, or people with ADHD that struggle to Start tasks and need help aligning with a task.
+- [ADHD Wise skills](https://github.com/mostafa-drz/adhd-wise-skills) - Free skills for adults with ADHD: Task Unsticker shrinks an avoided task to a 5-minute first step and does it with you, Tone Decoder reads a worrying message, and Brain Dump → Today keeps the day to three things.
 
 ### App Automation via Composio
 
